@@ -1,3 +1,19 @@
+# Unbounded sum-free subset excess for positive integers
+
+## Original statement
+
+Does there exist a single function $\omega\colon\mathbb{N}\to\mathbb{R}$ with $\omega(n)\to+\infty$ such that every set $A$ of $n$ positive integers has a sum-free subset $B\subseteq A$ of size at least $\frac{n}{3}+\omega(n)$?
+
+## Source or original work
+
+Ben Green, 100 Open Problems, Section 1, Problem 1, page 2. Erdős Problems relates it to Problem 792. Green’s update on page 3 credits Bedert’s affirmative answer.
+
+## Definitions and assumptions
+
+A finite set $B$ is sum-free if $x+y=z$ has no solution with $x,y,z\in B$. The summands may coincide. The same function $\omega$ must work for every $n$ and every input set of size $n$.
+
+[Portal preparation and Lean input](lean/preparation/portal-publication/README.md)
+
 # Lean4Human Proof Workspace
 
 **English** · [简体中文](#简体中文)
