@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-010112-A9E7-PositiveIntegerSumFreeSubsetExcessTendsToInfinity",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "5035d48dfb4368e18b02b77492d6377ea178ce14b022000c3fb06b9a16e49919",
+      "source": {
+        "revision": "59d6268dd32497ed82a7eda9cbffc4e07927c243",
+        "path": "README.md",
+        "sha256": "c249056ce132f438f6c57392780699af5da1c3f970acf149bd2a0b0a4b3c3db4",
+        "authors": [
+          "Ben Green"
+        ],
+        "locator": "Section 1, Problem 1, printed page 2, the main question on a sum-free subset of positive integers with a guaranteed excess tending to infinity.",
+        "prior_credit": "Paul Erdős established the one-third lower bound and asked whether it could be improved. Green’s list poses the positive-integer question. Benjamin Bedert’s Theorem 1.2 gives an affirmative answer via a double-logarithmic lower bound."
+      },
+      "reading": {
+        "en": {
+          "statement": "Does there exist a single function $\\omega\\colon\\mathbb{N}\\to\\mathbb{R}$ with $\\omega(n)\\to+\\infty$ such that every set $A$ of $n$ positive integers has a sum-free subset $B\\subseteq A$ of size at least $\\frac{n}{3}+\\omega(n)$?",
+          "title": "Unbounded sum-free subset excess for positive integers",
+          "value": "This asks for a uniform improvement over the one-third guarantee that eventually exceeds every fixed constant."
+        },
+        "zh": {
+          "statement": "是否存在一个函数 $\\omega\\colon\\mathbb{N}\\to\\mathbb{R}$，满足 $\\omega(n)\\to+\\infty$，使得每个含 $n$ 个正整数的集合 $A$ 都有一个无和子集 $B\\subseteq A$，其大小至少为 $\\frac{n}{3}+\\omega(n)$？",
+          "title": "正整数集的无和子集保证超额是否趋于无穷",
+          "value": "这个问题检验三分之一的普适保证能否得到统一改进，使得超额最终超过任意给定常数。"
+        }
+      }
+    }
+  }
 }
